@@ -9,6 +9,13 @@ define('ROOT', __DIR__);
 define('APP_START', microtime(true));
 define('APP_VERSION', '1.0.0');
 
+// Automatic redirect to Web Installer if not installed yet
+if (!file_exists(ROOT . '/storage/installed') && file_exists(ROOT . '/install/index.php')) {
+    $scriptDir = rtrim(str_replace('/index.php', '', $_SERVER['SCRIPT_NAME'] ?? ''), '/');
+    header('Location: ' . $scriptDir . '/install/');
+    exit;
+}
+
 // Load helpers first (functions available globally)
 require_once ROOT . '/app/core/helpers.php';
 

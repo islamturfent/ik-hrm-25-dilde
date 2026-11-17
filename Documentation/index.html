@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StaffHR — Complete Human Resource & PDKS Management Documentation</title>
+  <style>
+    :root {
+      --primary: #2563eb;
+      --primary-hover: #1d4ed8;
+      --bg: #0f172a;
+      --card-bg: #1e293b;
+      --text: #f8fafc;
+      --text-muted: #94a3b8;
+      --border: #334155;
+      --code-bg: #020617;
+      --success: #10b981;
+      --warning: #f59e0b;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      display: flex;
+    }
+    /* Sidebar */
+    .sidebar {
+      width: 280px;
+      height: 100vh;
+      position: sticky;
+      top: 0;
+      background: #020617;
+      border-right: 1px solid var(--border);
+      padding: 24px 16px;
+      overflow-y: auto;
+      flex-shrink: 0;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand-logo {
+      width: 40px;
+      height: 40px;
+      background: linear-gradient(135deg, #2563eb, #6366f1);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 18px;
+    }
+    .brand-title {
+      font-size: 18px;
+      font-weight: 800;
+      color: #fff;
+    }
+    .brand-version {
+      font-size: 11px;
+      color: var(--primary);
+      font-weight: 700;
+    }
+    .nav-group-title {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      margin: 16px 8px 8px 8px;
+      font-weight: 700;
+    }
+    .nav-link {
+      display: block;
+      padding: 8px 12px;
+      color: #cbd5e1;
+      text-decoration: none;
+      font-size: 13px;
+      border-radius: 8px;
+      transition: all 0.15s;
+    }
+    .nav-link:hover {
+      background: var(--card-bg);
+      color: #fff;
+    }
+    /* Content */
+    .content {
+      flex: 1;
+      max-width: 960px;
+      padding: 40px 60px;
+      margin: 0 auto;
+    }
+    h1 { font-size: 32px; font-weight: 900; margin-bottom: 10px; color: #fff; }
+    h2 { font-size: 24px; font-weight: 800; margin: 40px 0 16px; border-bottom: 1px solid var(--border); padding-bottom: 8px; color: #fff; }
+    h3 { font-size: 18px; font-weight: 700; margin: 24px 0 12px; color: #e2e8f0; }
+    p { margin-bottom: 16px; color: #cbd5e1; font-size: 15px; }
+    ul, ol { margin-bottom: 16px; padding-left: 24px; color: #cbd5e1; font-size: 14px; }
+    li { margin-bottom: 6px; }
+    /* Cards & Badges */
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      margin: 20px 0;
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .badge-success { background: rgba(16, 185, 129, 0.15); color: #34d399; border: 1px solid rgba(16, 185, 129, 0.3); }
+    .badge-info { background: rgba(37, 99, 235, 0.15); color: #60a5fa; border: 1px solid rgba(37, 99, 235, 0.3); }
+    .badge-warning { background: rgba(245, 158, 11, 0.15); color: #fbbf24; border: 1px solid rgba(245, 158, 11, 0.3); }
+    /* Table */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0;
+      background: var(--card-bg);
+      border-radius: 12px;
+      overflow: hidden;
+      font-size: 13px;
+    }
+    th, td { padding: 12px 16px; text-align: left; border-bottom: 1px solid var(--border); }
+    th { background: #020617; color: #f1f5f9; font-weight: 700; }
+    /* Code blocks */
+    pre, code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    pre {
+      background: var(--code-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      overflow-x: auto;
+      margin: 16px 0;
+      font-size: 13px;
+      color: #38bdf8;
+    }
+    code:not(pre code) {
+      background: var(--code-bg);
+      padding: 2px 6px;
+      border-radius: 4px;
+      color: #f43f5e;
+      font-size: 13px;
+    }
+    .tip-box {
+      border-left: 4px solid var(--primary);
+      background: rgba(37, 99, 235, 0.08);
+      padding: 16px 20px;
+      border-radius: 0 12px 12px 0;
+      margin: 20px 0;
+      font-size: 14px;
+    }
+    @media (max-width: 900px) {
+      body { flex-direction: column; }
+      .sidebar { width: 100%; height: auto; position: static; }
+      .content { padding: 24px 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation Sidebar -->
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-logo">İK</div>
+      <div>
+        <div class="brand-title">StaffHR</div>
+        <div class="brand-version">v1.0.0 Documentation</div>
+      </div>
+    </div>
+
+    <div class="nav-group-title">Getting Started</div>
+    <a href="#overview" class="nav-link">1. System Overview</a>
+    <a href="#features" class="nav-link">2. Key Features</a>
+    <a href="#requirements" class="nav-link">3. Server Requirements</a>
+
+    <div class="nav-group-title">Installation</div>
+    <a href="#installation" class="nav-link">4. Web Installer Setup</a>
+    <a href="#manual-install" class="nav-link">5. Manual Configuration</a>
+    <a href="#cpanel" class="nav-link">6. cPanel / Plesk Hosting</a>
+
+    <div class="nav-group-title">Configuration</div>
+    <a href="#email-smtp" class="nav-link">7. SMTP Email Setup</a>
+    <a href="#cron-jobs" class="nav-link">8. Cron Jobs Automation</a>
+    <a href="#languages" class="nav-link">9. Multi-Language Guide</a>
+    <a href="#demo-mode" class="nav-link">10. Public Demo Mode</a>
+
+    <div class="nav-group-title">Support & Updates</div>
+    <a href="#troubleshooting" class="nav-link">11. Troubleshooting & FAQ</a>
+    <a href="#changelog" class="nav-link">12. Changelog & Support</a>
+  </aside>
+
+  <!-- Main Content Body -->
+  <main class="content">
+
+    <!-- Header Section -->
+    <section id="overview">
+      <h1>StaffHR — HR & PDKS Management System</h1>
+      <p>Thank you for purchasing <strong>StaffHR</strong>! StaffHR is an enterprise-grade, high-performance Human Resource, PDKS Attendance, Leave Management, Compensation & Multi-Language system built cleanly with modern PHP (Zero heavy framework bloat) and Tailwind CSS.</p>
+
+      <div class="card">
+        <h3 style="margin-top:0;">Package Quick Summary</h3>
+        <p>This software package contains everything required to deploy your comprehensive HR platform on shared hosting (cPanel/Plesk), VPS, or local development environments.</p>
+        <span class="badge badge-success">PHP 8.1 - 8.3 Ready</span>
+        <span class="badge badge-info">25 World Languages</span>
+        <span class="badge badge-warning">Zero-Dependency Native SMTP</span>
+      </div>
+    </section>
+
+    <!-- Key Features -->
+    <section id="features">
+      <h2>2. Key Features</h2>
+      <ul>
+        <li><strong>25 Complete Languages:</strong> English, Turkish, Kurdish, German, French, Spanish, Italian, Portuguese, Dutch, Polish, Czech, Russian, Arabic, Chinese, Japanese, Korean, Hindi, Persian, Indonesian, Romanian, Swedish, Danish, Finnish, Ukrainian, Azerbaijani.</li>
+        <li><strong>Attendance & PDKS Tracking:</strong> Clock In/Out, GPS radius tolerance, IP whitelist/blacklist, QR Code Mobile Punching, and Standalone Tablet Kiosk Mode.</li>
+        <li><strong>Interactive Monthly Puantaj Grid:</strong> Fast timesheet matrix with custom attendance legends, editable working statuses, and one-click Excel/CSV exports.</li>
+        <li><strong>Leave Management:</strong> Multi-tiered approval chains, balance tracking, paid/unpaid status, and PDF leave forms.</li>
+        <li><strong>Custom Dynamic Report Builder:</strong> Build custom reporting templates with instant table previews and exportable CSVs.</li>
+        <li><strong>Labor Law Calculators (Hesaplama Araçları):</strong> Severance pay (Kıdem Tazminatı), Notice pay (İhbar), Overtime (Fazla Mesai), and Net-to-Gross salary calculation tools.</li>
+        <li><strong>Enterprise Security:</strong> CSRF protection on all forms & AJAX, Session hardening, Password complexity rules, Brute-force throttling, and CSV injection sanitization.</li>
+        <li><strong>PWA (Progressive Web App):</strong> Installable on mobile phones & tablets as a native mobile app with offline service worker.</li>
+      </ul>
+    </section>
+
+    <!-- Server Requirements -->
+    <section id="requirements">
+      <h2>3. Server Requirements</h2>
+      <p>StaffHR is optimized for maximum compatibility across Linux, Windows, cPanel, and Plesk hosting servers.</p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Requirement</th>
+            <th>Minimum Version</th>
+            <th>Recommended</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>PHP Version</td>
+            <td>PHP 8.1.0</td>
+            <td>PHP 8.2 or 8.3</td>
+          </tr>
+          <tr>
+            <td>MySQL Database</td>
+            <td>MySQL 5.7+ or MariaDB 10.3+</td>
+            <td>MySQL 8.0+</td>
+          </tr>
+          <tr>
+            <td>Web Server</td>
+            <td>Apache with <code>mod_rewrite</code></td>
+            <td>Apache 2.4+ / Nginx with PHP-FPM</td>
+          </tr>
+          <tr>
+            <td>PHP Extensions</td>
+            <td colspan="2"><code>PDO</code>, <code>pdo_mysql</code>, <code>mbstring</code>, <code>openssl</code>, <code>curl</code>, <code>fileinfo</code>, <code>gd</code> or <code>imagick</code>, <code>json</code>, <code>ctype</code></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Installation -->
+    <section id="installation">
+      <h2>4. Web Installer Setup (Recommended)</h2>
+      <p>StaffHR includes an automated 6-step Web Installation Wizard:</p>
+
+      <ol>
+        <li>Upload all files from the <code>Upload/</code> folder to your web server (e.g. <code>public_html/</code> on cPanel).</li>
+        <li>Ensure directory write permissions (<code>CHMOD 775</code> or <code>755</code>) on:
+          <ul>
+            <li><code>storage/</code></li>
+            <li><code>storage/logs/</code></li>
+            <li><code>storage/lang_cache/</code></li>
+            <li><code>public/uploads/</code></li>
+            <li><code>config/</code></li>
+          </ul>
+        </li>
+        <li>Create an empty MySQL database and database user via your cPanel / Plesk dashboard.</li>
+        <li>Open your browser and navigate to your website: <code>http://yourdomain.com/</code>. You will be automatically redirected to <code>/install/</code>.</li>
+        <li>Follow the on-screen steps:
+          <ul>
+            <li><strong>Step 1:</strong> System requirements auto-check.</li>
+            <li><strong>Step 2:</strong> Directory write permissions auto-check.</li>
+            <li><strong>Step 3:</strong> Enter your Envato <strong>Purchase Code</strong>.</li>
+            <li><strong>Step 4:</strong> Enter your MySQL Host, Database Name, User, and Password. Click <em>Connect & Install Database</em>.</li>
+            <li><strong>Step 5:</strong> Configure your Organization Name and Super Administrator credentials.</li>
+            <li><strong>Step 6:</strong> Installation finishes! For security, delete the <code>install/</code> folder from your server.</li>
+          </ul>
+        </li>
+      </ol>
+    </section>
+
+    <!-- SMTP Setup -->
+    <section id="email-smtp">
+      <h2>7. SMTP Email Configuration</h2>
+      <p>StaffHR features a built-in, zero-dependency SMTP socket client with STARTTLS, SSL, and plain SMTP support:</p>
+      <ol>
+        <li>Log in to your StaffHR dashboard as <strong>Super Admin</strong>.</li>
+        <li>Navigate to <strong>Güvenlik & Sistem Bakımı &gt; E-posta Bildirim Tercihleri</strong> (<code>/settings/notifications</code>).</li>
+        <li>Enter your SMTP server credentials:
+          <ul>
+            <li><strong>SMTP Host:</strong> e.g., <code>smtp.gmail.com</code>, <code>smtp.office365.com</code>, or <code>mail.yourcompany.com</code>.</li>
+            <li><strong>SMTP Port:</strong> <code>587</code> (for TLS) or <code>465</code> (for SSL).</li>
+            <li><strong>Encryption:</strong> TLS (Recommended) or SSL.</li>
+            <li><strong>SMTP Username:</strong> your email address (e.g. <code>noreply@yourcompany.com</code>).</li>
+            <li><strong>SMTP Password:</strong> your mailbox password or Gmail App Password.</li>
+          </ul>
+        </li>
+        <li>Use the live <strong>"Bağlantıyı Test Et" (Test Connection)</strong> button to send a diagnostic test message and view real-time handshake logs without leaving the page!</li>
+      </ol>
+    </section>
+
+    <!-- Cron Jobs -->
+    <section id="cron-jobs">
+      <h2>8. Cron Jobs Automation</h2>
+      <p>To automate birthday reminders, work anniversary notifications, and automated PDKS evaluations, configure the following cron job on your cPanel or Linux server:</p>
+
+      <pre><code>* * * * * php /home/yourcpaneluser/public_html/cron.php >/dev/null 2>&1</code></pre>
+    </section>
+
+    <!-- Public Demo Mode -->
+    <section id="demo-mode">
+      <h2>10. Public Demo Mode</h2>
+      <p>If you deploy a public demonstration site for prospective buyers or team evaluations, you can prevent visitors from modifying admin passwords, deleting employees, or downloading database backups:</p>
+      <ol>
+        <li>Open <code>config/app.php</code>.</li>
+        <li>Set <code>define('DEMO_MODE', true);</code>.</li>
+        <li>When active, all destructive or administrative operations will be safely guarded with an informative toast message.</li>
+      </ol>
+    </section>
+
+    <!-- Troubleshooting -->
+    <section id="troubleshooting">
+      <h2>11. Troubleshooting & FAQ</h2>
+
+      <div class="card">
+        <h3>Q: I see a 404 Not Found error on sub-pages like /login or /dashboard</h3>
+        <p><strong>Fix:</strong> Ensure Apache's <code>mod_rewrite</code> is enabled and your <code>.htaccess</code> file is uploaded to the root directory. On Nginx, ensure <code>try_files $uri $uri/ /index.php?$query_string;</code> is configured.</p>
+      </div>
+
+      <div class="card">
+        <h3>Q: File upload or logo changes are not saving</h3>
+        <p><strong>Fix:</strong> Verify that <code>public/uploads/</code> and its subdirectories have write permissions (<code>chmod 775</code> or <code>chmod 755</code>).</p>
+      </div>
+    </section>
+
+    <!-- Changelog -->
+    <section id="changelog">
+      <h2>12. Changelog & Support</h2>
+      <div class="card">
+        <h3>Version 1.0.0 — Official Launch</h3>
+        <span class="badge badge-success">Released: November 2026</span>
+        <ul style="margin-top: 12px;">
+          <li>Initial stable release on CodeCanyon.</li>
+          <li>Complete HR, Leaves, PDKS Attendance, and Puantaj matrix.</li>
+          <li>25 Complete languages with dynamic locale switcher.</li>
+          <li>PWA mobile installation support.</li>
+          <li>Automated 6-step Web Installation Wizard.</li>
+        </ul>
+      </div>
+
+      <div class="tip-box">
+        <strong>Need Assistance?</strong><br>
+        For technical assistance, feature requests, or custom extensions, please open a ticket via your CodeCanyon Support tab or contact the developer directly at <strong>islamturfent@gmail.com</strong>.
+      </div>
+    </section>
+
+  </main>
+
+</body>
+</html>

@@ -1167,3 +1167,25 @@ function format_payroll_period_name(array|object $period): string
 
     return $rawName ?: __('general.payroll');
 }
+
+/**
+ * Check if the application is running in Public Demo Mode
+ */
+function is_demo_mode(): bool
+{
+    return defined('DEMO_MODE') && DEMO_MODE === true;
+}
+
+/**
+ * Enforce Demo Mode restrictions on mutating sensitive actions
+ * Returns true if action is blocked by Demo Mode
+ */
+function check_demo_mode(): bool
+{
+    if (is_demo_mode()) {
+        $_SESSION['flash']['error'][] = __('general.demo_mode_restriction') ?: 'Bu işlem canlı demo sürümünde güvenlik nedeniyle devre dışı bırakılmıştır.';
+        return true;
+    }
+    return false;
+}
+

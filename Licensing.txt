@@ -1,0 +1,21 @@
+========================================================================
+Envato Market / CodeCanyon Item License
+StaffHR — Human Resource Management System
+========================================================================
+
+Each license purchased through CodeCanyon grants you, or one client, a non-exclusive, 
+non-transferrable license to use the item under the Envato Regular License or 
+Extended License terms.
+
+Regular License:
+- Use in a single end product for yourself or one client.
+- The end product cannot be sold to end users.
+
+Extended License:
+- Use in a single end product for yourself or one client.
+- The end product may be distributed or sold to end users.
+
+For complete license terms, please visit:
+https://codecanyon.net/licenses/standard
+
+Copyright (c) Islam Turfent (https://github.com/islamturfent). All rights reserved.

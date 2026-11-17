@@ -10,6 +10,7 @@ define('APP_URL',         'http://localhost/ik');
 define('APP_ENV',         'development'); // development | production
 define('APP_TIMEZONE',    'Europe/Istanbul');
 define('APP_DEFAULT_LANG','tr');
+define('DEMO_MODE',       false); // Set to true on public demo sites to lock administrative mutations
 
 // Supported languages: add more as you translate them
 define('APP_LANGUAGES', [

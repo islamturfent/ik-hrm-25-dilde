@@ -224,4 +224,5 @@ return array (
   'only_active' => 'Sadece Aktifleri Göster',
   'export_pdf' => 'PDF İndir',
   'nav_calculators' => 'Hesaplama Araçları',
+  'demo_mode_restriction' => 'Bu işlem canlı demo sürümünde güvenlik nedeniyle devre dışı bırakılmıştır.',
 );

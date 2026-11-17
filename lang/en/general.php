@@ -224,4 +224,5 @@ return array (
   'only_active' => 'Show Active Only',
   'export_pdf' => 'Export PDF',
   'nav_calculators' => 'Calculation Tools',
+  'demo_mode_restriction' => 'This action is disabled in the live demo version for security reasons.',
 );
