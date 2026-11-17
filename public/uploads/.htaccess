@@ -1,0 +1,27 @@
+# Prevent script execution in uploads directory
+Options -ExecCGI -Indexes
+
+<FilesMatch "\.(php|phtml|php3|php4|php5|php7|php8|phps|phar|pl|py|pyc|cgi|sh|bash|exe|bat|cmd)$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order Deny,Allow
+        Deny from all
+    </IfModule>
+</FilesMatch>
+
+# Disable PHP engine if mod_php is present
+<IfModule mod_php.c>
+    php_flag engine off
+</IfModule>
+<IfModule mod_php7.c>
+    php_flag engine off
+</IfModule>
+<IfModule mod_php8.c>
+    php_flag engine off
+</IfModule>
+
+# Serve files as static content only
+RemoveHandler .php .phtml .php3 .php4 .php5 .php7 .php8 .phps .phar
+SetHandler default-handler

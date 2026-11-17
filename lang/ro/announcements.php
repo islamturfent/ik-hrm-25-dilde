@@ -1,0 +1,38 @@
+<?php
+
+return [
+    'title' => 'Anunturi si Buletinul Companiei',
+    'subtitle' => 'Distribuiți știri, politici, evenimente și actualizări importante ale companiei întregii dvs. organizații.',
+    'publish_new' => 'Publicați un anunț nou',
+    'announcement_title' => 'Titlul anunțului',
+    'content' => 'Conținut și detalii',
+    'category' => 'Categorie',
+    'pinned' => 'Fixat în partea de sus',
+    'pin_help' => 'Păstrați acest anunț fixat în partea de sus a buletinului și a tabloului de bord.',
+    'categories' => ['general' => 'General', 'hr' => 'Human Resources', 'event' => 'Event & Culture', 'policy' => 'Policy & Compliance', 'celebration' => 'Celebration'],
+    'published_by' => 'Publicat de',
+    'delete_confirm' => 'Sigur doriți să ștergeți acest anunț?',
+    'no_announcements' => 'Niciun anunt publicat inca.',
+    'announcement_created' => 'Anunțul a fost publicat cu succes.',
+    'announcement_deleted' => 'Anunțul a fost șters.',
+    'read_more' => 'Citeşte mai mult',
+
+    // Category management & actions
+    'manage_categories' => 'Gestionați categoriile',
+    'add_category' => 'Adăugați o categorie nouă',
+    'edit_category' => 'Editați categoria',
+    'category_name' => 'Numele categoriei',
+    'category_color' => 'Temă de culoare',
+    'category_subtitle' => 'Adăugați, editați sau ștergeți categorii de anunțuri',
+    'existing_categories' => 'Categorii existente',
+    'announcements_count' => 'Anunțuri',
+    'delete_category_confirm' => 'Sigur doriți să ștergeți această categorie? Anunțurile din această categorie vor fi mutate într-o altă categorie.',
+    'category_created' => 'Categoria a fost creată cu succes.',
+    'category_updated' => 'Categoria a fost actualizată cu succes.',
+    'category_deleted' => 'Categoria a fost ștearsă.',
+    'cannot_delete_last_category' => 'Nu puteți șterge singura categorie rămasă.',
+    'category_name_required' => 'Numele categoriei este obligatoriu.',
+    'title_content_required' => 'Titlul și conținutul anunțului sunt obligatorii.',
+    'published_success' => 'Anunțul a fost publicat cu succes.',
+    'deleted_success' => 'Anunțul a fost șters.',
+];

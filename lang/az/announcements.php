@@ -1,0 +1,38 @@
+<?php
+
+return [
+    'title' => 'Elanlar və Şirkət Bülleteni',
+    'subtitle' => 'Şirkət xəbərlərini, siyasətlərini, hadisələrini və mühüm yeniləmələri bütün təşkilatınızla paylaşın.',
+    'publish_new' => 'Yeni Elan dərc edin',
+    'announcement_title' => 'Elanın Başlığı',
+    'content' => 'Məzmun və Təfərrüatlar',
+    'category' => 'Kateqoriya',
+    'pinned' => 'Yuxarıya bərkidildi',
+    'pin_help' => 'Bu elanı bülletenin və idarə panelinin yuxarı hissəsində bərkidin.',
+    'categories' => ['general' => 'General', 'hr' => 'Human Resources', 'event' => 'Event & Culture', 'policy' => 'Policy & Compliance', 'celebration' => 'Celebration'],
+    'published_by' => 'tərəfindən nəşr edilmişdir',
+    'delete_confirm' => 'Bu elanı silmək istədiyinizə əminsiniz?',
+    'no_announcements' => 'Hələlik heç bir elan dərc olunmayıb.',
+    'announcement_created' => 'Elan uğurla dərc olundu.',
+    'announcement_deleted' => 'Elan silindi.',
+    'read_more' => 'Ətraflı Oxu',
+
+    // Category management & actions
+    'manage_categories' => 'Kateqoriyaları İdarə Et',
+    'add_category' => 'Yeni Kateqoriya Əlavə Et',
+    'edit_category' => 'Kateqoriyanı Redaktə Et',
+    'category_name' => 'Kateqoriya Adı',
+    'category_color' => 'Rəng Mövzusu',
+    'category_subtitle' => 'Elan kateqoriyalarını əlavə edin, redaktə edin və ya silin',
+    'existing_categories' => 'Mövcud Kateqoriyalar',
+    'announcements_count' => 'Elanlar',
+    'delete_category_confirm' => 'Bu kateqoriyanı silmək istədiyinizə əminsiniz? Bu kateqoriyadakı elanlar başqa kateqoriyaya köçürüləcək.',
+    'category_created' => 'Kateqoriya uğurla yaradıldı.',
+    'category_updated' => 'Kateqoriya uğurla yeniləndi.',
+    'category_deleted' => 'Kateqoriya silindi.',
+    'cannot_delete_last_category' => 'Qalan yeganə kateqoriyanı silə bilməzsiniz.',
+    'category_name_required' => 'Kateqoriya adı tələb olunur.',
+    'title_content_required' => 'Elanın başlığı və məzmunu tələb olunur.',
+    'published_success' => 'Elan uğurla dərc olundu.',
+    'deleted_success' => 'Elan silindi.',
+];

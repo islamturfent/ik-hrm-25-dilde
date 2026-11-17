@@ -1,0 +1,38 @@
+<?php
+
+return [
+    'title' => 'Meddelanden och företagsbulletin',
+    'subtitle' => 'Dela företagsnyheter, policyer, evenemang och viktiga uppdateringar med hela din organisation.',
+    'publish_new' => 'Publicera nytt meddelande',
+    'announcement_title' => 'Annonsens titel',
+    'content' => 'Innehåll & detaljer',
+    'category' => 'Kategori',
+    'pinned' => 'Fäst till toppen',
+    'pin_help' => 'Håll det här meddelandet fäst längst upp på bulletinen och instrumentpanelen.',
+    'categories' => ['general' => 'General', 'hr' => 'Human Resources', 'event' => 'Event & Culture', 'policy' => 'Policy & Compliance', 'celebration' => 'Celebration'],
+    'published_by' => 'Utgiven av',
+    'delete_confirm' => 'Är du säker på att du vill ta bort det här meddelandet?',
+    'no_announcements' => 'Inga annonser har publicerats ännu.',
+    'announcement_created' => 'Tillkännagivandet har publicerats framgångsrikt.',
+    'announcement_deleted' => 'Meddelandet har tagits bort.',
+    'read_more' => 'Läs mer',
+
+    // Category management & actions
+    'manage_categories' => 'Hantera kategorier',
+    'add_category' => 'Lägg till ny kategori',
+    'edit_category' => 'Redigera kategori',
+    'category_name' => 'Kategorinamn',
+    'category_color' => 'Färgtema',
+    'category_subtitle' => 'Lägg till, redigera eller ta bort meddelandekategorier',
+    'existing_categories' => 'Befintliga kategorier',
+    'announcements_count' => 'Meddelanden',
+    'delete_category_confirm' => 'Är du säker på att du vill ta bort den här kategorin? Meddelanden i denna kategori flyttas till en annan kategori.',
+    'category_created' => 'Kategorin har skapats framgångsrikt.',
+    'category_updated' => 'Kategorin har uppdaterats framgångsrikt.',
+    'category_deleted' => 'Kategorin har tagits bort.',
+    'cannot_delete_last_category' => 'Du kan inte ta bort den enda återstående kategorin.',
+    'category_name_required' => 'Kategorinamn krävs.',
+    'title_content_required' => 'Meddelanderubrik och innehåll krävs.',
+    'published_success' => 'Meddelandet har publicerats framgångsrikt.',
+    'deleted_success' => 'Meddelandet har tagits bort.',
+];

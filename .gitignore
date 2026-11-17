@@ -1,0 +1,45 @@
+# Operating System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE & Editor files
+.idea/
+.vscode/
+.gemini/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+
+# Environment & Private configurations
+.env
+.env.backup
+.env.local
+
+# Installation lock
+storage/installed
+
+# Logs & Debugging
+storage/logs/*.log
+!storage/logs/.gitkeep
+
+# Temporary & Cache files
+storage/cache/*
+!storage/cache/.gitkeep
+storage/sessions/*
+!storage/sessions/.gitkeep
+
+# Uploaded employee documents (Keep directory structure & security .htaccess)
+public/uploads/documents/*
+!public/uploads/documents/.gitkeep
+!public/uploads/.htaccess
+
+# Python / Build temporary artifacts
+__pycache__/
+*.pyc
+*.pyo
+package/
+dist/
+build/
+*.zip

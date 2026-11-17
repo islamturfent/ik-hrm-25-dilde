@@ -1,0 +1,38 @@
+<?php
+
+return [
+    'title' => 'اطلاعیه ها و بولتن شرکت',
+    'subtitle' => 'اخبار شرکت، سیاست ها، رویدادها و به روز رسانی های مهم را با کل سازمان خود به اشتراک بگذارید.',
+    'publish_new' => 'انتشار اطلاعیه جدید',
+    'announcement_title' => 'عنوان اطلاعیه',
+    'content' => 'محتوا و جزئیات',
+    'category' => 'دسته بندی',
+    'pinned' => 'به بالا پین شد',
+    'pin_help' => 'این اعلامیه را در بالای بولتن و داشبورد سنجاق نگه دارید.',
+    'categories' => ['general' => 'General', 'hr' => 'Human Resources', 'event' => 'Event & Culture', 'policy' => 'Policy & Compliance', 'celebration' => 'Celebration'],
+    'published_by' => 'منتشر شده توسط',
+    'delete_confirm' => 'آیا مطمئنید که می خواهید این اعلامیه را حذف کنید؟',
+    'no_announcements' => 'هنوز هیچ اطلاعیه ای منتشر نشده است.',
+    'announcement_created' => 'اطلاعیه با موفقیت منتشر شد',
+    'announcement_deleted' => 'اطلاعیه حذف شد',
+    'read_more' => 'ادامه مطلب',
+
+    // Category management & actions
+    'manage_categories' => 'مدیریت دسته‌ها',
+    'add_category' => 'افزودن دسته جدید',
+    'edit_category' => 'ویرایش دسته',
+    'category_name' => 'نام دسته',
+    'category_color' => 'تم رنگی',
+    'category_subtitle' => 'افزودن، ویرایش یا حذف دسته‌های اطلاعیه',
+    'existing_categories' => 'دسته‌های موجود',
+    'announcements_count' => 'اطلاعیه‌ها',
+    'delete_category_confirm' => 'آیا مطمئن هستید که می‌خواهید این دسته را حذف کنید؟ اطلاعیه‌های این دسته به دسته دیگری منتقل می‌شوند.',
+    'category_created' => 'دسته با موفقیت ایجاد شد.',
+    'category_updated' => 'دسته با موفقیت به‌روزرسانی شد.',
+    'category_deleted' => 'دسته حذف شد.',
+    'cannot_delete_last_category' => 'شما نمی‌توانید تنها دسته باقی‌مانده را حذف کنید.',
+    'category_name_required' => 'نام دسته الزامی است.',
+    'title_content_required' => 'عنوان و محتوای اطلاعیه الزامی است.',
+    'published_success' => 'اطلاعیه با موفقیت منتشر شد.',
+    'deleted_success' => 'اطلاعیه حذف شد.',
+];

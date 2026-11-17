@@ -1,0 +1,38 @@
+<?php
+
+return [
+    'title' => 'Объявления и бюллетень компании',
+    'subtitle' => 'Делитесь новостями компании, политиками, событиями и важными обновлениями со всей вашей организацией.',
+    'publish_new' => 'Опубликовать новое объявление',
+    'announcement_title' => 'Название объявления',
+    'content' => 'Содержание и детали',
+    'category' => 'Категория',
+    'pinned' => 'Закреплено вверху',
+    'pin_help' => 'Закрепите это объявление вверху бюллетеня и информационной панели.',
+    'categories' => ['general' => 'General', 'hr' => 'Human Resources', 'event' => 'Event & Culture', 'policy' => 'Policy & Compliance', 'celebration' => 'Celebration'],
+    'published_by' => 'Опубликовано',
+    'delete_confirm' => 'Вы уверены, что хотите удалить это объявление?',
+    'no_announcements' => 'Объявления пока не опубликованы.',
+    'announcement_created' => 'Объявление успешно опубликовано.',
+    'announcement_deleted' => 'Объявление удалено.',
+    'read_more' => 'Подробнее',
+
+    // Category management & actions
+    'manage_categories' => 'Управление категориями',
+    'add_category' => 'Добавить новую категорию',
+    'edit_category' => 'Редактировать категорию',
+    'category_name' => 'Название категории',
+    'category_color' => 'Цветовая тема',
+    'category_subtitle' => 'Добавляйте, редактируйте или удаляйте категории объявлений',
+    'existing_categories' => 'Существующие категории',
+    'announcements_count' => 'Объявления',
+    'delete_category_confirm' => 'Вы уверены, что хотите удалить эту категорию? Объявления из этой категории будут перемещены в другую категорию.',
+    'category_created' => 'Категория успешно создана.',
+    'category_updated' => 'Категория успешно обновлена.',
+    'category_deleted' => 'Категория удалена.',
+    'cannot_delete_last_category' => 'Вы не можете удалить единственную оставшуюся категорию.',
+    'category_name_required' => 'Название категории обязательно.',
+    'title_content_required' => 'Заголовок и содержание объявления обязательны.',
+    'published_success' => 'Объявление успешно опубликовано.',
+    'deleted_success' => 'Объявление удалено.',
+];

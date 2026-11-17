@@ -1,0 +1,38 @@
+<?php
+
+return [
+    'title' => 'Annonces et bulletin d\'entreprise',
+    'subtitle' => 'Partagez les actualités, les politiques, les événements et les mises à jour importantes de l\'entreprise avec l\'ensemble de votre organisation.',
+    'publish_new' => 'Publier une nouvelle annonce',
+    'announcement_title' => 'Titre de l\'annonce',
+    'content' => 'Contenu et détails',
+    'category' => 'Catégorie',
+    'pinned' => 'Épinglé en haut',
+    'pin_help' => 'Gardez cette annonce épinglée en haut du bulletin et du tableau de bord.',
+    'categories' => ['general' => 'General', 'hr' => 'Human Resources', 'event' => 'Event & Culture', 'policy' => 'Policy & Compliance', 'celebration' => 'Celebration'],
+    'published_by' => 'Publié par',
+    'delete_confirm' => 'Êtes-vous sûr de vouloir supprimer cette annonce ?',
+    'no_announcements' => 'Aucune annonce publiée pour l\'instant.',
+    'announcement_created' => 'L\'annonce a été publiée avec succès.',
+    'announcement_deleted' => 'L\'annonce a été supprimée.',
+    'read_more' => 'Lire la suite',
+
+    // Category management & actions
+    'manage_categories' => 'Gérer les catégories',
+    'add_category' => 'Ajouter une nouvelle catégorie',
+    'edit_category' => 'Modifier la catégorie',
+    'category_name' => 'Nom de la catégorie',
+    'category_color' => 'Thème de couleur',
+    'category_subtitle' => 'Ajouter, modifier ou supprimer des catégories d\'annonces',
+    'existing_categories' => 'Catégories existantes',
+    'announcements_count' => 'Annonces',
+    'delete_category_confirm' => 'Êtes-vous sûr de vouloir supprimer cette catégorie ? Les annonces de cette catégorie seront déplacées vers une autre catégorie.',
+    'category_created' => 'La catégorie a été créée avec succès.',
+    'category_updated' => 'La catégorie a été mise à jour avec succès.',
+    'category_deleted' => 'La catégorie a été supprimée.',
+    'cannot_delete_last_category' => 'Vous ne pouvez pas supprimer la seule catégorie restante.',
+    'category_name_required' => 'Le nom de la catégorie est requis.',
+    'title_content_required' => 'Le titre et le contenu de l\'annonce sont requis.',
+    'published_success' => 'L\'annonce a été publiée avec succès.',
+    'deleted_success' => 'L\'annonce a été supprimée.',
+];

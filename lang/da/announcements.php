@@ -1,0 +1,38 @@
+<?php
+
+return [
+    'title' => 'Meddelelser og virksomhedsbulletin',
+    'subtitle' => 'Del virksomhedsnyheder, politikker, begivenheder og vigtige opdateringer med hele din organisation.',
+    'publish_new' => 'Udgiv ny meddelelse',
+    'announcement_title' => 'Meddelelsens titel',
+    'content' => 'Indhold og detaljer',
+    'category' => 'Kategori',
+    'pinned' => 'Fastgjort til toppen',
+    'pin_help' => 'Hold denne meddelelse fastgjort øverst på bulletin og dashboard.',
+    'categories' => ['general' => 'General', 'hr' => 'Human Resources', 'event' => 'Event & Culture', 'policy' => 'Policy & Compliance', 'celebration' => 'Celebration'],
+    'published_by' => 'Udgivet af',
+    'delete_confirm' => 'Er du sikker på, at du vil slette denne meddelelse?',
+    'no_announcements' => 'Ingen meddelelser offentliggjort endnu.',
+    'announcement_created' => 'Meddelelsen er blevet offentliggjort.',
+    'announcement_deleted' => 'Meddelelsen er blevet slettet.',
+    'read_more' => 'Læs mere',
+
+    // Category management & actions
+    'manage_categories' => 'Administrer kategorier',
+    'add_category' => 'Tilføj ny kategori',
+    'edit_category' => 'Rediger kategori',
+    'category_name' => 'Kategorinavn',
+    'category_color' => 'Farvetema',
+    'category_subtitle' => 'Tilføj, rediger eller slet meddelelseskategorier',
+    'existing_categories' => 'Eksisterende kategorier',
+    'announcements_count' => 'Meddelelser',
+    'delete_category_confirm' => 'Er du sikker på, at du vil slette denne kategori? Meddelelser i denne kategori flyttes til en anden kategori.',
+    'category_created' => 'Kategorien er blevet oprettet.',
+    'category_updated' => 'Kategorien er blevet opdateret.',
+    'category_deleted' => 'Kategorien er slettet.',
+    'cannot_delete_last_category' => 'Du kan ikke slette den eneste tilbageværende kategori.',
+    'category_name_required' => 'Kategorinavn er påkrævet.',
+    'title_content_required' => 'Meddelelsens titel og indhold er påkrævet.',
+    'published_success' => 'Meddelelsen er blevet offentliggjort.',
+    'deleted_success' => 'Meddelelsen er slettet.',
+];

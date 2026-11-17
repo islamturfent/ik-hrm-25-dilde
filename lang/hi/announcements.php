@@ -1,0 +1,38 @@
+<?php
+
+return [
+    'title' => 'घोषणाएँ और कंपनी बुलेटिन',
+    'subtitle' => 'अपने पूरे संगठन के साथ कंपनी समाचार, नीतियां, घटनाएं और महत्वपूर्ण अपडेट साझा करें।',
+    'publish_new' => 'नई घोषणा प्रकाशित करें',
+    'announcement_title' => 'घोषणा शीर्षक',
+    'content' => 'सामग्री एवं विवरण',
+    'category' => 'श्रेणी',
+    'pinned' => 'शीर्ष पर पिन किया गया',
+    'pin_help' => 'इस घोषणा को बुलेटिन और डैशबोर्ड के शीर्ष पर पिन करके रखें।',
+    'categories' => ['general' => 'General', 'hr' => 'Human Resources', 'event' => 'Event & Culture', 'policy' => 'Policy & Compliance', 'celebration' => 'Celebration'],
+    'published_by' => 'द्वारा प्रकाशित',
+    'delete_confirm' => 'क्या आप वाकई इस घोषणा को हटाना चाहते हैं?',
+    'no_announcements' => 'अभी तक कोई घोषणा प्रकाशित नहीं हुई.',
+    'announcement_created' => 'घोषणा सफलतापूर्वक प्रकाशित कर दी गई है.',
+    'announcement_deleted' => 'घोषणा हटा दी गई है.',
+    'read_more' => 'और पढ़ें',
+
+    // Category management & actions
+    'manage_categories' => 'श्रेणियाँ प्रबंधित करें',
+    'add_category' => 'नई श्रेणी जोड़ें',
+    'edit_category' => 'श्रेणी संपादित करें',
+    'category_name' => 'श्रेणी का नाम',
+    'category_color' => 'रंग थीम',
+    'category_subtitle' => 'घोषणा श्रेणियाँ जोड़ें, संपादित करें या हटाएं',
+    'existing_categories' => 'मौजूदा श्रेणियाँ',
+    'announcements_count' => 'घोषणाएँ',
+    'delete_category_confirm' => 'क्या आप वाकई इस श्रेणी को हटाना चाहते हैं? इस श्रेणी की घोषणाएं दूसरी श्रेणी में स्थानांतरित कर दी जाएंगी।',
+    'category_created' => 'श्रेणी सफलतापूर्वक बनाई गई है।',
+    'category_updated' => 'श्रेणी सफलतापूर्वक अपडेट की गई है।',
+    'category_deleted' => 'श्रेणी हटा दी गई है।',
+    'cannot_delete_last_category' => 'आप एकमात्र बची हुई श्रेणी को हटा नहीं सकते।',
+    'category_name_required' => 'श्रेणी का नाम आवश्यक है।',
+    'title_content_required' => 'घोषणा शीर्षक और सामग्री आवश्यक हैं।',
+    'published_success' => 'घोषणा सफलतापूर्वक प्रकाशित हो गई है।',
+    'deleted_success' => 'घोषणा हटा दी गई है।',
+];

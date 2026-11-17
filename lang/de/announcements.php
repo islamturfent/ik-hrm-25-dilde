@@ -1,0 +1,38 @@
+<?php
+
+return [
+    'title' => 'Ankündigungen und Firmenbulletin',
+    'subtitle' => 'Teilen Sie Unternehmensnachrichten, Richtlinien, Ereignisse und wichtige Updates mit Ihrem gesamten Unternehmen.',
+    'publish_new' => 'Neue Ankündigung veröffentlichen',
+    'announcement_title' => 'Titel der Ankündigung',
+    'content' => 'Inhalt & Details',
+    'category' => 'Kategorie',
+    'pinned' => 'Oben angepinnt',
+    'pin_help' => 'Bewahren Sie diese Ankündigung oben im Bulletin und im Dashboard auf.',
+    'categories' => ['general' => 'General', 'hr' => 'Human Resources', 'event' => 'Event & Culture', 'policy' => 'Policy & Compliance', 'celebration' => 'Celebration'],
+    'published_by' => 'Veröffentlicht von',
+    'delete_confirm' => 'Sind Sie sicher, dass Sie diese Ankündigung löschen möchten?',
+    'no_announcements' => 'Noch keine Ankündigungen veröffentlicht.',
+    'announcement_created' => 'Die Ankündigung wurde erfolgreich veröffentlicht.',
+    'announcement_deleted' => 'Ankündigung wurde gelöscht.',
+    'read_more' => 'Lesen Sie mehr',
+
+    // Category management & actions
+    'manage_categories' => 'Kategorien verwalten',
+    'add_category' => 'Neue Kategorie hinzufügen',
+    'edit_category' => 'Kategorie bearbeiten',
+    'category_name' => 'Kategoriename',
+    'category_color' => 'Farbthema',
+    'category_subtitle' => 'Ankündigungskategorien hinzufügen, bearbeiten oder löschen',
+    'existing_categories' => 'Vorhandene Kategorien',
+    'announcements_count' => 'Ankündigungen',
+    'delete_category_confirm' => 'Sind Sie sicher, dass Sie diese Kategorie löschen möchten? Ankündigungen in dieser Kategorie werden in eine andere Kategorie verschoben.',
+    'category_created' => 'Kategorie wurde erfolgreich erstellt.',
+    'category_updated' => 'Kategorie wurde erfolgreich aktualisiert.',
+    'category_deleted' => 'Kategorie wurde gelöscht.',
+    'cannot_delete_last_category' => 'Sie können die einzige verbleibende Kategorie nicht löschen.',
+    'category_name_required' => 'Kategoriename ist erforderlich.',
+    'title_content_required' => 'Titel und Inhalt der Ankündigung sind erforderlich.',
+    'published_success' => 'Ankündigung wurde erfolgreich veröffentlicht.',
+    'deleted_success' => 'Ankündigung wurde gelöscht.',
+];

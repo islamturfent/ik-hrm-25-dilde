@@ -1,0 +1,38 @@
+<?php
+
+return [
+    'title' => 'الإعلانات ونشرة الشركة',
+    'subtitle' => 'شارك أخبار الشركة وسياساتها وأحداثها وتحديثاتها المهمة مع مؤسستك بأكملها.',
+    'publish_new' => 'نشر إعلان جديد',
+    'announcement_title' => 'عنوان الإعلان',
+    'content' => 'المحتوى والتفاصيل',
+    'category' => 'الفئة',
+    'pinned' => 'مثبت في الأعلى',
+    'pin_help' => 'أبقِ هذا الإعلان مثبتًا في أعلى النشرة ولوحة المعلومات.',
+    'categories' => ['general' => 'General', 'hr' => 'Human Resources', 'event' => 'Event & Culture', 'policy' => 'Policy & Compliance', 'celebration' => 'Celebration'],
+    'published_by' => 'نشرت من قبل',
+    'delete_confirm' => 'هل أنت متأكد أنك تريد حذف هذا الإعلان؟',
+    'no_announcements' => 'لم يتم نشر أي إعلانات حتى الآن.',
+    'announcement_created' => 'تم نشر الإعلان بنجاح.',
+    'announcement_deleted' => 'تم حذف الإعلان.',
+    'read_more' => 'اقرأ المزيد',
+
+    // Category management & actions
+    'manage_categories' => 'إدارة الفئات',
+    'add_category' => 'إضافة فئة جديدة',
+    'edit_category' => 'تعديل الفئة',
+    'category_name' => 'اسم الفئة',
+    'category_color' => 'سمة اللون',
+    'category_subtitle' => 'إضافة أو تعديل أو حذف فئات الإعلانات',
+    'existing_categories' => 'الفئات الحالية',
+    'announcements_count' => 'إعلانات',
+    'delete_category_confirm' => 'هل أنت متأكد أنك تريد حذف هذه الفئة؟ سيتم نقل الإعلانات الموجودة في هذه الفئة إلى فئة أخرى.',
+    'category_created' => 'تم إنشاء الفئة بنجاح.',
+    'category_updated' => 'تم تحديث الفئة بنجاح.',
+    'category_deleted' => 'تم حذف الفئة.',
+    'cannot_delete_last_category' => 'لا يمكنك حذف الفئة الوحيدة المتبقية.',
+    'category_name_required' => 'اسم الفئة مطلوب.',
+    'title_content_required' => 'عنوان الإعلان ومحتواه مطلوبان.',
+    'published_success' => 'تم نشر الإعلان بنجاح.',
+    'deleted_success' => 'تم حذف الإعلان.',
+];

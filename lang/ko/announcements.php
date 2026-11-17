@@ -1,0 +1,38 @@
+<?php
+
+return [
+    'title' => '공지사항 및 회사게시판',
+    'subtitle' => '회사 뉴스, 정책, 이벤트 및 중요한 업데이트를 전체 조직과 공유하세요.',
+    'publish_new' => '새 공지 게시',
+    'announcement_title' => '공지사항 제목',
+    'content' => '콘텐츠 및 세부정보',
+    'category' => '카테고리',
+    'pinned' => '상단에 고정됨',
+    'pin_help' => '이 공지사항을 게시판과 대시보드 상단에 고정해 두세요.',
+    'categories' => ['general' => 'General', 'hr' => 'Human Resources', 'event' => 'Event & Culture', 'policy' => 'Policy & Compliance', 'celebration' => 'Celebration'],
+    'published_by' => '게시자:',
+    'delete_confirm' => '이 공지를 삭제하시겠습니까?',
+    'no_announcements' => '아직 게시된 공지사항이 없습니다.',
+    'announcement_created' => '공지사항이 성공적으로 게시되었습니다.',
+    'announcement_deleted' => '공지가 삭제되었습니다.',
+    'read_more' => '자세히 알아보기',
+
+    // Category management & actions
+    'manage_categories' => '카테고리 관리',
+    'add_category' => '새 카테고리 추가',
+    'edit_category' => '카테고리 수정',
+    'category_name' => '카테고리 이름',
+    'category_color' => '색상 테마',
+    'category_subtitle' => '공지 카테고리 추가, 수정 또는 삭제',
+    'existing_categories' => '기존 카테고리',
+    'announcements_count' => '공지사항',
+    'delete_category_confirm' => '이 카테고리를 삭제하시겠습니까? 이 카테고리의 공지사항은 다른 카테고리로 이동됩니다.',
+    'category_created' => '카테고리가 성공적으로 생성되었습니다.',
+    'category_updated' => '카테고리가 성공적으로 업데이트되었습니다.',
+    'category_deleted' => '카테고리가 삭제되었습니다.',
+    'cannot_delete_last_category' => '유일하게 남은 카테고리는 삭제할 수 없습니다.',
+    'category_name_required' => '카테고리 이름은 필수입니다.',
+    'title_content_required' => '공지 제목과 내용은 필수입니다.',
+    'published_success' => '공지사항이 성공적으로 게시되었습니다.',
+    'deleted_success' => '공지사항이 삭제되었습니다.',
+];

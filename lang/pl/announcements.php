@@ -1,0 +1,38 @@
+<?php
+
+return [
+    'title' => 'Ogłoszenia i biuletyn firmowy',
+    'subtitle' => 'Udostępniaj wiadomości firmowe, zasady, wydarzenia i ważne aktualizacje całej organizacji.',
+    'publish_new' => 'Opublikuj nowe ogłoszenie',
+    'announcement_title' => 'Tytuł ogłoszenia',
+    'content' => 'Treść i szczegóły',
+    'category' => 'Kategoria',
+    'pinned' => 'Przypięte do góry',
+    'pin_help' => 'Trzymaj to ogłoszenie przypięte u góry biuletynu i pulpitu nawigacyjnego.',
+    'categories' => ['general' => 'General', 'hr' => 'Human Resources', 'event' => 'Event & Culture', 'policy' => 'Policy & Compliance', 'celebration' => 'Celebration'],
+    'published_by' => 'Opublikowane przez',
+    'delete_confirm' => 'Czy na pewno chcesz usunąć to ogłoszenie?',
+    'no_announcements' => 'Nie opublikowano jeszcze żadnych ogłoszeń.',
+    'announcement_created' => 'Ogłoszenie zostało pomyślnie opublikowane.',
+    'announcement_deleted' => 'Ogłoszenie zostało usunięte.',
+    'read_more' => 'Przeczytaj więcej',
+
+    // Category management & actions
+    'manage_categories' => 'Zarządzaj kategoriami',
+    'add_category' => 'Dodaj nową kategorię',
+    'edit_category' => 'Edytuj kategorię',
+    'category_name' => 'Nazwa kategorii',
+    'category_color' => 'Motyw kolorystyczny',
+    'category_subtitle' => 'Dodawaj, edytuj lub usuwaj kategorie ogłoszeń',
+    'existing_categories' => 'Istniejące kategorie',
+    'announcements_count' => 'Ogłoszenia',
+    'delete_category_confirm' => 'Czy na pewno chcesz usunąć tę kategorię? Ogłoszenia w tej kategorii zostaną przeniesione do innej kategorii.',
+    'category_created' => 'Kategoria została pomyślnie utworzona.',
+    'category_updated' => 'Kategoria została pomyślnie zaktualizowana.',
+    'category_deleted' => 'Kategoria została usunięta.',
+    'cannot_delete_last_category' => 'Nie możesz usunąć jedynej pozostałej kategorii.',
+    'category_name_required' => 'Nazwa kategorii jest wymagana.',
+    'title_content_required' => 'Tytuł i treść ogłoszenia są wymagane.',
+    'published_success' => 'Ogłoszenie zostało pomyślnie opublikowane.',
+    'deleted_success' => 'Ogłoszenie zostało usunięte.',
+];

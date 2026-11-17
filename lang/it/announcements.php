@@ -1,0 +1,38 @@
+<?php
+
+return [
+    'title' => 'Annunci e bollettino aziendale',
+    'subtitle' => 'Condividi notizie, politiche, eventi e aggiornamenti importanti dell\'azienda con l\'intera organizzazione.',
+    'publish_new' => 'Pubblica nuovo annuncio',
+    'announcement_title' => 'Titolo dell\'annuncio',
+    'content' => 'Contenuto e dettagli',
+    'category' => 'Categoria',
+    'pinned' => 'Appuntato in alto',
+    'pin_help' => 'Mantieni questo annuncio appuntato nella parte superiore del bollettino e della dashboard.',
+    'categories' => ['general' => 'General', 'hr' => 'Human Resources', 'event' => 'Event & Culture', 'policy' => 'Policy & Compliance', 'celebration' => 'Celebration'],
+    'published_by' => 'Pubblicato da',
+    'delete_confirm' => 'Sei sicuro di voler eliminare questo annuncio?',
+    'no_announcements' => 'Nessun annuncio ancora pubblicato.',
+    'announcement_created' => 'L\'annuncio è stato pubblicato con successo.',
+    'announcement_deleted' => 'L\'annuncio è stato cancellato.',
+    'read_more' => 'Leggi di più',
+
+    // Category management & actions
+    'manage_categories' => 'Gestisci categorie',
+    'add_category' => 'Aggiungi nuova categoria',
+    'edit_category' => 'Modifica categoria',
+    'category_name' => 'Nome della categoria',
+    'category_color' => 'Tema colore',
+    'category_subtitle' => 'Aggiungi, modifica o elimina le categorie degli annunci',
+    'existing_categories' => 'Categorie esistenti',
+    'announcements_count' => 'Annunci',
+    'delete_category_confirm' => 'Sei sicuro di voler eliminare questa categoria? Gli annunci in questa categoria verranno spostati in un\'altra categoria.',
+    'category_created' => 'La categoria è stata creata con successo.',
+    'category_updated' => 'La categoria è stata aggiornata con successo.',
+    'category_deleted' => 'La categoria è stata eliminata.',
+    'cannot_delete_last_category' => 'Non puoi eliminare l\'unica categoria rimasta.',
+    'category_name_required' => 'Il nome della categoria è obbligatorio.',
+    'title_content_required' => 'Il titolo e il contenuto dell\'annuncio sono obbligatori.',
+    'published_success' => 'L\'annuncio è stato pubblicato con successo.',
+    'deleted_success' => 'L\'annuncio è stato eliminato.',
+];

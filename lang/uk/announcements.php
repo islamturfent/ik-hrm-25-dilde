@@ -1,0 +1,38 @@
+<?php
+
+return [
+    'title' => 'Оголошення та бюлетень компанії',
+    'subtitle' => 'Поділіться новинами компанії, політикою, подіями та важливими оновленнями з усією організацією.',
+    'publish_new' => 'Опублікувати нове оголошення',
+    'announcement_title' => 'Заголовок оголошення',
+    'content' => 'Вміст і деталі',
+    'category' => 'Категорія',
+    'pinned' => 'Закріплено вгорі',
+    'pin_help' => 'Закріпіть це оголошення у верхній частині бюлетеня та інформаційної панелі.',
+    'categories' => ['general' => 'General', 'hr' => 'Human Resources', 'event' => 'Event & Culture', 'policy' => 'Policy & Compliance', 'celebration' => 'Celebration'],
+    'published_by' => 'Опубліковано',
+    'delete_confirm' => 'Ви впевнені, що хочете видалити це оголошення?',
+    'no_announcements' => 'Ще немає опублікованих оголошень.',
+    'announcement_created' => 'Оголошення успішно опубліковано.',
+    'announcement_deleted' => 'Оголошення видалено.',
+    'read_more' => 'Детальніше',
+
+    // Category management & actions
+    'manage_categories' => 'Керування категоріями',
+    'add_category' => 'Додати нову категорію',
+    'edit_category' => 'Редагувати категорію',
+    'category_name' => 'Назва категорії',
+    'category_color' => 'Колірна тема',
+    'category_subtitle' => 'Додавайте, редагуйте або видаляйте категорії оголошень',
+    'existing_categories' => 'Існуючі категорії',
+    'announcements_count' => 'Оголошення',
+    'delete_category_confirm' => 'Ви впевнені, що хочете видалити цю категорію? Оголошення з цієї категорії будуть перенесені до іншої категорії.',
+    'category_created' => 'Категорію успішно створено.',
+    'category_updated' => 'Категорію успішно оновлено.',
+    'category_deleted' => 'Категорію видалено.',
+    'cannot_delete_last_category' => 'Ви не можете видалити єдину категорію, що залишилася.',
+    'category_name_required' => 'Назва категорії обов\'язкова.',
+    'title_content_required' => 'Заголовок і зміст оголошення обов\'язкові.',
+    'published_success' => 'Оголошення успішно опубліковано.',
+    'deleted_success' => 'Оголошення видалено.',
+];

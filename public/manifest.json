@@ -1,0 +1,62 @@
+{
+  "name": "HR Management & PDKS",
+  "short_name": "HR & PDKS",
+  "description": "Kurumsal İnsan Kaynakları, Temassız QR PDKS, Mesai ve İzin Yönetim Platformu",
+  "start_url": "/ik/login?source=pwa",
+  "scope": "/ik/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#2563eb",
+  "orientation": "any",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "/ik/public/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/ik/public/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/ik/public/icons/icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/ik/public/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "PDKS / Kiosk",
+      "short_name": "PDKS",
+      "description": "QR Kod ve Tuş Takımı ile PDKS Giriş-Çıkış Ekranı",
+      "url": "/ik/attendance/qr",
+      "icons": [{ "src": "/ik/public/icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "İzin Talepleri",
+      "short_name": "İzinler",
+      "description": "İzin Taleplerini Yönet",
+      "url": "/ik/leaves",
+      "icons": [{ "src": "/ik/public/icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Profilim",
+      "short_name": "Profil",
+      "description": "Kişisel Profil ve Ayarlar",
+      "url": "/ik/profile",
+      "icons": [{ "src": "/ik/public/icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ],
+  "categories": ["business", "productivity"]
+}

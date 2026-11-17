@@ -1,0 +1,38 @@
+<?php
+
+return [
+    'title' => 'Anúncios e Boletim da Empresa',
+    'subtitle' => 'Compartilhe notícias, políticas, eventos e atualizações importantes da empresa com toda a organização.',
+    'publish_new' => 'Publicar novo anúncio',
+    'announcement_title' => 'Título do anúncio',
+    'content' => 'Conteúdo e detalhes',
+    'category' => 'Categoria',
+    'pinned' => 'Fixado no topo',
+    'pin_help' => 'Mantenha este anúncio fixado na parte superior do boletim e do painel.',
+    'categories' => ['general' => 'General', 'hr' => 'Human Resources', 'event' => 'Event & Culture', 'policy' => 'Policy & Compliance', 'celebration' => 'Celebration'],
+    'published_by' => 'Publicado por',
+    'delete_confirm' => 'Tem certeza de que deseja excluir este anúncio?',
+    'no_announcements' => 'Nenhum anúncio publicado ainda.',
+    'announcement_created' => 'O anúncio foi publicado com sucesso.',
+    'announcement_deleted' => 'O anúncio foi excluído.',
+    'read_more' => 'Leia mais',
+
+    // Category management & actions
+    'manage_categories' => 'Gerenciar categorias',
+    'add_category' => 'Adicionar nova categoria',
+    'edit_category' => 'Editar categoria',
+    'category_name' => 'Nome da categoria',
+    'category_color' => 'Tema de cor',
+    'category_subtitle' => 'Adicionar, editar ou excluir categorias de anúncios',
+    'existing_categories' => 'Categorias existentes',
+    'announcements_count' => 'Anúncios',
+    'delete_category_confirm' => 'Tem certeza de que deseja excluir esta categoria? Os anúncios desta categoria serão movidos para outra categoria.',
+    'category_created' => 'A categoria foi criada com sucesso.',
+    'category_updated' => 'A categoria foi atualizada com sucesso.',
+    'category_deleted' => 'A categoria foi excluída.',
+    'cannot_delete_last_category' => 'Você não pode excluir a única categoria restante.',
+    'category_name_required' => 'O nome da categoria é obrigatório.',
+    'title_content_required' => 'O título e o conteúdo do anúncio são obrigatórios.',
+    'published_success' => 'O anúncio foi publicado com sucesso.',
+    'deleted_success' => 'O anúncio foi excluído.',
+];

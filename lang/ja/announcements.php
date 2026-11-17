@@ -1,0 +1,38 @@
+<?php
+
+return [
+    'title' => 'お知らせと社内報',
+    'subtitle' => '会社のニュース、ポリシー、イベント、重要な最新情報を組織全体と共有します。',
+    'publish_new' => '新しいお知らせの発行',
+    'announcement_title' => 'お知らせタイトル',
+    'content' => '内容と詳細',
+    'category' => 'カテゴリ',
+    'pinned' => 'トップに固定',
+    'pin_help' => 'このお知らせを速報とダッシュボードの上部に固定してください。',
+    'categories' => ['general' => 'General', 'hr' => 'Human Resources', 'event' => 'Event & Culture', 'policy' => 'Policy & Compliance', 'celebration' => 'Celebration'],
+    'published_by' => '発行者',
+    'delete_confirm' => 'このお知らせを削除してもよろしいですか?',
+    'no_announcements' => 'まだ発表はありません。',
+    'announcement_created' => 'お知らせが無事に公開されました。',
+    'announcement_deleted' => 'お知らせは削除されました。',
+    'read_more' => '続きを読む',
+
+    // Category management & actions
+    'manage_categories' => 'カテゴリー管理',
+    'add_category' => '新規カテゴリー追加',
+    'edit_category' => 'カテゴリーを編集',
+    'category_name' => 'カテゴリー名',
+    'category_color' => 'カラーテーマ',
+    'category_subtitle' => 'お知らせカテゴリーの追加、編集、削除',
+    'existing_categories' => '既存のカテゴリー',
+    'announcements_count' => 'お知らせ',
+    'delete_category_confirm' => 'このカテゴリーを削除してもよろしいですか？このカテゴリーのお知らせは別のカテゴリーに移動されます。',
+    'category_created' => 'カテゴリーが正常に作成されました。',
+    'category_updated' => 'カテゴリーが正常に更新されました。',
+    'category_deleted' => 'カテゴリーが削除されました。',
+    'cannot_delete_last_category' => '残っている唯一のカテゴリーを削除することはできません。',
+    'category_name_required' => 'カテゴリー名は必須です。',
+    'title_content_required' => 'お知らせのタイトルと内容は必須です。',
+    'published_success' => 'お知らせが正常に公開されました。',
+    'deleted_success' => 'お知らせが削除されました。',
+];

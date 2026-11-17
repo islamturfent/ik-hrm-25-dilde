@@ -1,0 +1,38 @@
+<?php
+
+return [
+    'title' => 'Aankondigingen en bedrijfsbulletin',
+    'subtitle' => 'Deel bedrijfsnieuws, beleid, evenementen en belangrijke updates met uw hele organisatie.',
+    'publish_new' => 'Publiceer nieuwe aankondiging',
+    'announcement_title' => 'Titel van aankondiging',
+    'content' => 'Inhoud en details',
+    'category' => 'Categorie',
+    'pinned' => 'Vastgemaakt aan de bovenkant',
+    'pin_help' => 'Houd deze aankondiging bovenaan het bulletin en op het dashboard vastgezet.',
+    'categories' => ['general' => 'General', 'hr' => 'Human Resources', 'event' => 'Event & Culture', 'policy' => 'Policy & Compliance', 'celebration' => 'Celebration'],
+    'published_by' => 'Gepubliceerd door',
+    'delete_confirm' => 'Weet u zeker dat u deze aankondiging wilt verwijderen?',
+    'no_announcements' => 'Er zijn nog geen aankondigingen gepubliceerd.',
+    'announcement_created' => 'De aankondiging is met succes gepubliceerd.',
+    'announcement_deleted' => 'Mededeling is verwijderd.',
+    'read_more' => 'Lees meer',
+
+    // Category management & actions
+    'manage_categories' => 'Categorieën beheren',
+    'add_category' => 'Nieuwe categorie toevoegen',
+    'edit_category' => 'Categorie bewerken',
+    'category_name' => 'Categorienaam',
+    'category_color' => 'Kleurthema',
+    'category_subtitle' => 'Aankondigingscategorieën toevoegen, bewerken of verwijderen',
+    'existing_categories' => 'Bestaande categorieën',
+    'announcements_count' => 'Aankondigingen',
+    'delete_category_confirm' => 'Weet u zeker dat u deze categorie wilt verwijderen? Aankondigingen in deze categorie worden naar een andere categorie verplaatst.',
+    'category_created' => 'Categorie is succesvol aangemaakt.',
+    'category_updated' => 'Categorie is succesvol bijgewerkt.',
+    'category_deleted' => 'Categorie is verwijderd.',
+    'cannot_delete_last_category' => 'U kunt de enige overgebleven categorie niet verwijderen.',
+    'category_name_required' => 'Categorienaam is verplicht.',
+    'title_content_required' => 'Titel en inhoud van de aankondiging zijn verplicht.',
+    'published_success' => 'Aankondiging is succesvol gepubliceerd.',
+    'deleted_success' => 'Aankondiging is verwijderd.',
+];

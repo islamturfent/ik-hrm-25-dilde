@@ -1,0 +1,38 @@
+<?php
+
+return [
+    'title' => 'Oznámení a firemní bulletin',
+    'subtitle' => 'Sdílejte firemní zprávy, zásady, události a důležité aktualizace s celou vaší organizací.',
+    'publish_new' => 'Zveřejnit nové oznámení',
+    'announcement_title' => 'Název oznámení',
+    'content' => 'Obsah a podrobnosti',
+    'category' => 'Kategorie',
+    'pinned' => 'Připnuto nahoru',
+    'pin_help' => 'Udržujte toto oznámení připnuté v horní části bulletinu a panelu.',
+    'categories' => ['general' => 'General', 'hr' => 'Human Resources', 'event' => 'Event & Culture', 'policy' => 'Policy & Compliance', 'celebration' => 'Celebration'],
+    'published_by' => 'Vydal',
+    'delete_confirm' => 'Opravdu chcete toto oznámení smazat?',
+    'no_announcements' => 'Dosud nebyla zveřejněna žádná oznámení.',
+    'announcement_created' => 'Oznámení bylo úspěšně zveřejněno.',
+    'announcement_deleted' => 'Oznámení bylo smazáno.',
+    'read_more' => 'Přečtěte si více',
+
+    // Category management & actions
+    'manage_categories' => 'Spravovat kategorie',
+    'add_category' => 'Přidat novou kategorii',
+    'edit_category' => 'Upravit kategorii',
+    'category_name' => 'Název kategorie',
+    'category_color' => 'Barevný motiv',
+    'category_subtitle' => 'Přidávejte, upravujte nebo mazejte kategorie oznámení',
+    'existing_categories' => 'Existující kategorie',
+    'announcements_count' => 'Oznámení',
+    'delete_category_confirm' => 'Opravdu chcete tuto kategorii smazat? Oznámení v této kategorii budou přesunuta do jiné kategorie.',
+    'category_created' => 'Kategorie byla úspěšně vytvořena.',
+    'category_updated' => 'Kategorie byla úspěšně aktualizována.',
+    'category_deleted' => 'Kategorie byla smazána.',
+    'cannot_delete_last_category' => 'Nemůžete smazat jedinou zbývající kategorii.',
+    'category_name_required' => 'Název kategorie je povinný.',
+    'title_content_required' => 'Název a obsah oznámení jsou povinné.',
+    'published_success' => 'Oznámení bylo úspěšně zveřejněno.',
+    'deleted_success' => 'Oznámení bylo smazáno.',
+];

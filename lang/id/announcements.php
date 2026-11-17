@@ -1,0 +1,38 @@
+<?php
+
+return [
+    'title' => 'Pengumuman & Buletin Perusahaan',
+    'subtitle' => 'Bagikan berita, kebijakan, acara, dan pembaruan penting perusahaan kepada seluruh organisasi Anda.',
+    'publish_new' => 'Publikasikan Pengumuman Baru',
+    'announcement_title' => 'Judul Pengumuman',
+    'content' => 'Konten & Detail',
+    'category' => 'Kategori',
+    'pinned' => 'Disematkan ke Atas',
+    'pin_help' => 'Simpan pengumuman ini di bagian atas buletin dan dasbor.',
+    'categories' => ['general' => 'General', 'hr' => 'Human Resources', 'event' => 'Event & Culture', 'policy' => 'Policy & Compliance', 'celebration' => 'Celebration'],
+    'published_by' => 'Diterbitkan oleh',
+    'delete_confirm' => 'Apakah Anda yakin ingin menghapus pengumuman ini?',
+    'no_announcements' => 'Belum ada pengumuman yang dipublikasikan.',
+    'announcement_created' => 'Pengumuman telah berhasil dipublikasikan.',
+    'announcement_deleted' => 'Pengumuman telah dihapus.',
+    'read_more' => 'Baca Lebih Lanjut',
+
+    // Category management & actions
+    'manage_categories' => 'Kelola Kategori',
+    'add_category' => 'Tambah Kategori Baru',
+    'edit_category' => 'Edit Kategori',
+    'category_name' => 'Nama Kategori',
+    'category_color' => 'Tema Warna',
+    'category_subtitle' => 'Tambah, edit, atau hapus kategori pengumuman',
+    'existing_categories' => 'Kategori yang Ada',
+    'announcements_count' => 'Pengumuman',
+    'delete_category_confirm' => 'Apakah Anda yakin ingin menghapus kategori ini? Pengumuman dalam kategori ini akan dipindahkan ke kategori lain.',
+    'category_created' => 'Kategori berhasil dibuat.',
+    'category_updated' => 'Kategori berhasil diperbarui.',
+    'category_deleted' => 'Kategori telah dihapus.',
+    'cannot_delete_last_category' => 'Anda tidak dapat menghapus satu-satunya kategori yang tersisa.',
+    'category_name_required' => 'Nama kategori wajib diisi.',
+    'title_content_required' => 'Judul dan isi pengumuman wajib diisi.',
+    'published_success' => 'Pengumuman berhasil dipublikasikan.',
+    'deleted_success' => 'Pengumuman telah dihapus.',
+];

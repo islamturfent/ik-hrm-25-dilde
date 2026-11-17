@@ -1,0 +1,38 @@
+<?php
+
+return [
+    'title' => 'Anuncios y boletín de la empresa',
+    'subtitle' => 'Comparta noticias, políticas, eventos y actualizaciones importantes de la empresa con toda su organización.',
+    'publish_new' => 'Publicar nuevo anuncio',
+    'announcement_title' => 'Título del anuncio',
+    'content' => 'Contenido y detalles',
+    'category' => 'categoría',
+    'pinned' => 'Fijado en la parte superior',
+    'pin_help' => 'Mantenga este anuncio fijado en la parte superior del boletín y del panel.',
+    'categories' => ['general' => 'General', 'hr' => 'Human Resources', 'event' => 'Event & Culture', 'policy' => 'Policy & Compliance', 'celebration' => 'Celebration'],
+    'published_by' => 'Publicado por',
+    'delete_confirm' => '¿Estás seguro de que deseas eliminar este anuncio?',
+    'no_announcements' => 'Aún no hay anuncios publicados.',
+    'announcement_created' => 'El anuncio ha sido publicado exitosamente.',
+    'announcement_deleted' => 'El anuncio ha sido eliminado.',
+    'read_more' => 'Leer más',
+
+    // Category management & actions
+    'manage_categories' => 'Administrar categorías',
+    'add_category' => 'Añadir nueva categoría',
+    'edit_category' => 'Editar categoría',
+    'category_name' => 'Nombre de la categoría',
+    'category_color' => 'Tema de color',
+    'category_subtitle' => 'Añadir, editar o eliminar categorías de anuncios',
+    'existing_categories' => 'Categorías existentes',
+    'announcements_count' => 'Anuncios',
+    'delete_category_confirm' => '¿Está seguro de que desea eliminar esta categoría? Los anuncios de esta categoría se moverán a otra categoría.',
+    'category_created' => 'La categoría se ha creado correctamente.',
+    'category_updated' => 'La categoría se ha actualizado correctamente.',
+    'category_deleted' => 'La categoría ha sido eliminada.',
+    'cannot_delete_last_category' => 'No puede eliminar la única categoría restante.',
+    'category_name_required' => 'El nombre de la categoría es obligatorio.',
+    'title_content_required' => 'El título y el contenido del anuncio son obligatorios.',
+    'published_success' => 'El anuncio se ha publicado con éxito.',
+    'deleted_success' => 'El anuncio ha sido eliminado.',
+];

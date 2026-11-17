@@ -1,0 +1,38 @@
+<?php
+
+return [
+    'title' => 'Daxuyan & Bultena Pargîdaniyê',
+    'subtitle' => 'Nûçeyên pargîdanî, polîtîka, bûyer û nûvekirinên girîng bi tevahiya rêxistina xwe re parve bikin.',
+    'publish_new' => 'Daxuyaniya Nû biweşînin',
+    'announcement_title' => 'Sernavê Daxuyaniyê',
+    'content' => 'Naverok & Details',
+    'category' => 'Kategorî',
+    'pinned' => 'Pînekirî li Top',
+    'pin_help' => 'Vê ragihandinê li serê bulten û dashboardê girêdin.',
+    'categories' => ['general' => 'General', 'hr' => 'Human Resources', 'event' => 'Event & Culture', 'policy' => 'Policy & Compliance', 'celebration' => 'Celebration'],
+    'published_by' => 'Published by',
+    'delete_confirm' => 'Ma tu bi rastî dixwazî vê daxuyaniyê jê bibî?',
+    'no_announcements' => 'Hîn ti daxuyanî nehatine weşandin.',
+    'announcement_created' => 'Daxuyanî bi serkeftî hate weşandin.',
+    'announcement_deleted' => 'Daxuyanî hat jêbirin.',
+    'read_more' => 'Read More',
+
+    // Category management & actions
+    'manage_categories' => 'Kategoriyan birêve bibe',
+    'add_category' => 'Kategoriya nû zêde bike',
+    'edit_category' => 'Kategoriyê sererast bike',
+    'category_name' => 'Navê kategoriyê',
+    'category_color' => 'Mijara rengan',
+    'category_subtitle' => 'Kategoriyên daxuyaniyan zêde bike, sererast bike an jê bibe',
+    'existing_categories' => 'Kategoriyên heyî',
+    'announcements_count' => 'Daxuyanî',
+    'delete_category_confirm' => 'Gelo hûn bawer in ku hûn dixwazin vê kategoriyê jê bibin? Daxuyaniyên di vê kategoriyê de dê derbasî kategoriyek din bibin.',
+    'category_created' => 'Kategori bi serkeftî hate çêkirin.',
+    'category_updated' => 'Kategori bi serkeftî hate nûvekirin.',
+    'category_deleted' => 'Kategori hate jêbirin.',
+    'cannot_delete_last_category' => 'Hûn nikarin kategoriya tenê mayî jê bibin.',
+    'category_name_required' => 'Navê kategoriyê pêwîst e.',
+    'title_content_required' => 'Sernav û naveroka daxuyaniyê pêwîst e.',
+    'published_success' => 'Daxuyanî bi serkeftî hate weşandin.',
+    'deleted_success' => 'Daxuyanî hate jêbirin.',
+];

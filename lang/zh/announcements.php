@@ -1,0 +1,38 @@
+<?php
+
+return [
+    'title' => '公告及公司公告',
+    'subtitle' => '与整个组织分享公司新闻、政策、活动和重要更新。',
+    'publish_new' => '发布新公告',
+    'announcement_title' => '公告标题',
+    'content' => '内容及详情',
+    'category' => '类别',
+    'pinned' => '固定到顶部',
+    'pin_help' => '将此公告固定在公告和仪表板的顶部。',
+    'categories' => ['general' => 'General', 'hr' => 'Human Resources', 'event' => 'Event & Culture', 'policy' => 'Policy & Compliance', 'celebration' => 'Celebration'],
+    'published_by' => '发布者：',
+    'delete_confirm' => '您确定要删除此公告吗？',
+    'no_announcements' => '尚未发布任何公告。',
+    'announcement_created' => '公告已发布成功。',
+    'announcement_deleted' => '公告已被删除。',
+    'read_more' => '了解更多',
+
+    // Category management & actions
+    'manage_categories' => '管理分类',
+    'add_category' => '添加新分类',
+    'edit_category' => '编辑分类',
+    'category_name' => '分类名称',
+    'category_color' => '颜色主题',
+    'category_subtitle' => '添加、编辑或删除公告分类',
+    'existing_categories' => '现有分类',
+    'announcements_count' => '公告',
+    'delete_category_confirm' => '您确定要删除此分类吗？该分类下的公告将移至其他分类。',
+    'category_created' => '分类已成功创建。',
+    'category_updated' => '分类已成功更新。',
+    'category_deleted' => '分类已删除。',
+    'cannot_delete_last_category' => '您不能删除仅存的最后一个分类。',
+    'category_name_required' => '分类名称为必填项。',
+    'title_content_required' => '公告标题和内容为必填项。',
+    'published_success' => '公告已成功发布。',
+    'deleted_success' => '公告已删除。',
+];

@@ -1,0 +1,38 @@
+<?php
+
+return [
+    'title' => 'Ilmoitukset ja yritystiedote',
+    'subtitle' => 'Jaa yrityksen uutisia, käytäntöjä, tapahtumia ja tärkeitä päivityksiä koko organisaatiosi kanssa.',
+    'publish_new' => 'Julkaise uusi ilmoitus',
+    'announcement_title' => 'Ilmoituksen otsikko',
+    'content' => 'Sisältö & Yksityiskohdat',
+    'category' => 'Luokka',
+    'pinned' => 'Kiinnitetty alkuun',
+    'pin_help' => 'Pidä tämä ilmoitus kiinnitettynä tiedotteen ja kojelaudan yläosaan.',
+    'categories' => ['general' => 'General', 'hr' => 'Human Resources', 'event' => 'Event & Culture', 'policy' => 'Policy & Compliance', 'celebration' => 'Celebration'],
+    'published_by' => 'Julkaisija',
+    'delete_confirm' => 'Haluatko varmasti poistaa tämän ilmoituksen?',
+    'no_announcements' => 'Ei vielä julkaistuja ilmoituksia.',
+    'announcement_created' => 'Ilmoitus on julkaistu onnistuneesti.',
+    'announcement_deleted' => 'Ilmoitus on poistettu.',
+    'read_more' => 'Lue lisää',
+
+    // Category management & actions
+    'manage_categories' => 'Hallitse luokkia',
+    'add_category' => 'Lisää uusi luokka',
+    'edit_category' => 'Muokkaa luokkaa',
+    'category_name' => 'Luokan nimi',
+    'category_color' => 'Väriteema',
+    'category_subtitle' => 'Lisää, muokkaa tai poista ilmoitusluokkia',
+    'existing_categories' => 'Olemassa olevat luokat',
+    'announcements_count' => 'Ilmoitukset',
+    'delete_category_confirm' => 'Haluatko varmasti poistaa tämän luokan? Tämän luokan ilmoitukset siirretään toiseen luokkaan.',
+    'category_created' => 'Luokka on luotu onnistuneesti.',
+    'category_updated' => 'Luokka on päivitetty onnistuneesti.',
+    'category_deleted' => 'Luokka on poistettu.',
+    'cannot_delete_last_category' => 'Et voi poistaa ainoaa jäljellä olevaa luokkaa.',
+    'category_name_required' => 'Luokan nimi on pakollinen.',
+    'title_content_required' => 'Ilmoituksen otsikko ja sisältö ovat pakollisia.',
+    'published_success' => 'Ilmoitus on julkaistu onnistuneesti.',
+    'deleted_success' => 'Ilmoitus on poistettu.',
+];
